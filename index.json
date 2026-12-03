@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-03T09:41:40.960435Z",
+  "updatedAt": "2026-12-03T09:47:44.166765Z",
   "games": {
     "trickcal": {
       "gameId": "trickcal",
@@ -52,23 +52,23 @@
       "gameId": "lastorigin",
       "packageName": "com.smartjoy.LastOrigin_C",
       "displayName": "Last Origin",
-      "versionCode": 434,
-      "patchId": "lastorigin-2.6.25-v434-20261120-112904",
-      "dateDir": "261120",
-      "publishedAt": "2026-11-20T03:31:05.537340Z",
+      "versionCode": 444,
+      "patchId": "lastorigin-2.6.27-v444-20261203-174547",
+      "dateDir": "261203",
+      "publishedAt": "2026-12-03T09:47:44.166765Z",
       "fileCount": 2,
-      "rawBytes": 22316658,
+      "rawBytes": 22406178,
       "zip": {
-        "fileName": "lastorigin-261120-v434.zip",
-        "bytes": 8864035,
-        "sha256": "4a721f7c85438144cc7581dcc2128e91225a9130ae2c931ca6036fca99620ae3"
+        "fileName": "lastorigin-261203-v444.zip",
+        "bytes": 8898786,
+        "sha256": "2c4dd4565aa50983cc16390427117e4c585a1fd2fee7d09cd1a5a05b0bfef096"
       },
       "parts": [
         {
-          "fileName": "lastorigin-261120-v434.zip",
-          "bytes": 8864035,
-          "sha256": "4a721f7c85438144cc7581dcc2128e91225a9130ae2c931ca6036fca99620ae3",
-          "url": "https://github.com/hunterlee01123/zy-release/releases/download/lastorigin-261120-v434/lastorigin-261120-v434.zip"
+          "fileName": "lastorigin-261203-v444.zip",
+          "bytes": 8898786,
+          "sha256": "2c4dd4565aa50983cc16390427117e4c585a1fd2fee7d09cd1a5a05b0bfef096",
+          "url": "https://github.com/hunterlee01123/zy-release/releases/download/lastorigin-261203-v444/lastorigin-261203-v444.zip"
         }
       ],
       "apk": {
