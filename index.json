@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T10:50:50.445549Z",
+  "updatedAt": "2026-12-21T13:15:43.169846Z",
   "games": {
     "trickcal": {
       "gameId": "trickcal",
       "packageName": "com.epidgames.trickcalrevive",
       "displayName": "Trickcal Revive",
       "versionCode": 10707,
-      "patchId": "trickcal-10707-v10707-20261218-095207",
-      "dateDir": "261218",
-      "publishedAt": "2026-12-18T01:52:14.280469Z",
+      "patchId": "trickcal-10707-v10707-20261221-211522",
+      "dateDir": "261221",
+      "publishedAt": "2026-12-21T13:15:43.169846Z",
       "fileCount": 4,
-      "rawBytes": 29092925,
+      "rawBytes": 29112397,
       "zip": {
-        "fileName": "trickcal-261218-v10707.zip",
-        "bytes": 23168465,
-        "sha256": "35d0d3665ea744f245a6b041ea623123f7d94306d2a85e8df80ff152505a9673"
+        "fileName": "trickcal-261221-v10707.zip",
+        "bytes": 23188198,
+        "sha256": "58bbba27eb199f18fea3b518464564e745f67fb68749910ec4497c4063ce18a4"
       },
       "parts": [
         {
-          "fileName": "trickcal-261218-v10707.zip",
-          "bytes": 23168465,
-          "sha256": "35d0d3665ea744f245a6b041ea623123f7d94306d2a85e8df80ff152505a9673",
-          "url": "https://github.com/hunterlee01123/zy-release/releases/download/trickcal-261218-v10707/trickcal-261218-v10707.zip"
+          "fileName": "trickcal-261221-v10707.zip",
+          "bytes": 23188198,
+          "sha256": "58bbba27eb199f18fea3b518464564e745f67fb68749910ec4497c4063ce18a4",
+          "url": "https://github.com/hunterlee01123/Trickcal/releases/download/trickcal-261221-v10707/trickcal-261221-v10707.zip"
         }
       ],
       "apk": {
