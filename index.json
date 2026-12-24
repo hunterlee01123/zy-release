@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T10:50:50.445549Z",
+  "updatedAt": "2026-12-24T08:07:38.756198Z",
   "games": {
     "trickcal": {
       "gameId": "trickcal",
@@ -22,7 +22,7 @@
           "fileName": "trickcal-261224-v10711.zip",
           "bytes": 23260880,
           "sha256": "48484e4e4df9e1eb2aed93f6ad616f346842420ec13da6aeb80d4973d36de1a6",
-          "url": "https://github.com/hunterlee01123/Trickcal/releases/download/trickcal-261224-v10711/trickcal-261224-v10711.zip"
+          "url": "https://github.com/hunterlee01123/zy-release/releases/download/trickcal-261224-v10711/trickcal-261224-v10711.zip"
         }
       ],
       "apk": {
