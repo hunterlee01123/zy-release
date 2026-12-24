@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-24T08:07:38.756198Z",
+  "updatedAt": "2026-12-19T10:50:50.445549Z",
   "games": {
     "trickcal": {
       "gameId": "trickcal",
@@ -68,7 +68,7 @@
           "fileName": "lastorigin-261219-v448.zip",
           "bytes": 8926588,
           "sha256": "0d5d436a803cd511b787f37b20a47b0fad494dc4f0039c1e8217f163e2ee025b",
-          "url": "https://github.com/hunterlee01123/Trickcal/releases/download/lastorigin-261219-v448/lastorigin-261219-v448.zip"
+          "url": "https://github.com/hunterlee01123/zy-release/releases/download/lastorigin-261219-v448/lastorigin-261219-v448.zip"
         }
       ],
       "apk": {
