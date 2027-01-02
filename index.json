@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T13:51:02.955616Z",
+  "updatedAt": "2027-01-02T15:10:15.051780Z",
   "games": {
     "trickcal": {
       "gameId": "trickcal",
@@ -55,20 +55,20 @@
       "versionCode": 480,
       "patchId": "lastorigin-2.6.29-v480-20270102-213325",
       "dateDir": "270102",
-      "publishedAt": "2027-01-02T13:51:02.955616Z",
+      "publishedAt": "2027-01-02T15:10:15.051780Z",
       "fileCount": 2,
-      "rawBytes": 23159402,
+      "rawBytes": 46326992,
       "zip": {
-        "fileName": "lastorigin-270102-v480.zip",
-        "bytes": 9281204,
-        "sha256": "d58dfd22380ca9598720b4f1a071dd0b9bb6494ed9d118172fc938c4856d6638"
+        "fileName": "lastorigin-270102-v480-r2.zip",
+        "bytes": 18572708,
+        "sha256": "1ebdd6a57eeec64a793505513c8cc59d9464b4f80e42efc0938bf3c19fab35b2"
       },
       "parts": [
         {
-          "fileName": "lastorigin-270102-v480.zip",
-          "bytes": 9281204,
-          "sha256": "d58dfd22380ca9598720b4f1a071dd0b9bb6494ed9d118172fc938c4856d6638",
-          "url": "https://github.com/hunterlee01123/zy-release/releases/download/lastorigin-270102-v480/lastorigin-270102-v480.zip"
+          "fileName": "lastorigin-270102-v480-r2.zip",
+          "bytes": 18572708,
+          "sha256": "1ebdd6a57eeec64a793505513c8cc59d9464b4f80e42efc0938bf3c19fab35b2",
+          "url": "https://github.com/hunterlee01123/zy-release/releases/download/lastorigin-270102-v480-r2/lastorigin-270102-v480-r2.zip"
         }
       ],
       "apk": {
