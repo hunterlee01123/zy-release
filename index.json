@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T15:10:15.051780Z",
+  "updatedAt": "2027-01-02T15:21:42.289999Z",
   "games": {
     "trickcal": {
       "gameId": "trickcal",
@@ -53,22 +53,22 @@
       "packageName": "com.smartjoy.LastOrigin_C",
       "displayName": "Last Origin",
       "versionCode": 480,
-      "patchId": "lastorigin-2.6.29-v480-20270102-213325",
+      "patchId": "lastorigin-2.6.29-v480-20270102-232124",
       "dateDir": "270102",
-      "publishedAt": "2027-01-02T15:10:15.051780Z",
+      "publishedAt": "2027-01-02T15:21:42.289999Z",
       "fileCount": 2,
-      "rawBytes": 46326992,
+      "rawBytes": 23168609,
       "zip": {
-        "fileName": "lastorigin-270102-v480-r2.zip",
-        "bytes": 18572708,
-        "sha256": "1ebdd6a57eeec64a793505513c8cc59d9464b4f80e42efc0938bf3c19fab35b2"
+        "fileName": "lastorigin-270102-v480.zip",
+        "bytes": 9292347,
+        "sha256": "0901b33d451a519e1f0fbf0912f3affb9a9e6ee588138f383618cb46f80ebe27"
       },
       "parts": [
         {
-          "fileName": "lastorigin-270102-v480-r2.zip",
-          "bytes": 18572708,
-          "sha256": "1ebdd6a57eeec64a793505513c8cc59d9464b4f80e42efc0938bf3c19fab35b2",
-          "url": "https://github.com/hunterlee01123/zy-release/releases/download/lastorigin-270102-v480-r2/lastorigin-270102-v480-r2.zip"
+          "fileName": "lastorigin-270102-v480.zip",
+          "bytes": 9292347,
+          "sha256": "0901b33d451a519e1f0fbf0912f3affb9a9e6ee588138f383618cb46f80ebe27",
+          "url": "https://github.com/hunterlee01123/zy-release/releases/download/lastorigin-270102-v480/lastorigin-270102-v480.zip"
         }
       ],
       "apk": {
