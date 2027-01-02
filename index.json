@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02T15:21:42.289999Z",
+  "updatedAt": "2027-01-02T15:43:49.702517Z",
   "games": {
     "trickcal": {
       "gameId": "trickcal",
@@ -148,19 +148,19 @@
     }
   },
   "installer": {
-    "versionCode": 1798127137,
-    "versionName": "1.2.0-20261224.234537",
-    "fileName": "GameTranslationInstaller-1.2.0-20261224.234537-release.apk",
-    "bytes": 4105655,
-    "sha256": "58c16bf57473b56c0398463323dc9220fc0bf0c9fd21a509f3b45279be0a847c",
+    "versionCode": 1798904525,
+    "versionName": "1.3.0-20270102.234205",
+    "fileName": "GameTranslationInstaller-1.3.0-20270102.234205-release.apk",
+    "bytes": 16685976,
+    "sha256": "1a061cb53cb38e4aac3bb532109d1d38e658cc7832a0d501c76e032a85fcfd4b",
     "parts": [
       {
-        "fileName": "GameTranslationInstaller-1.2.0-20261224.234537-release.apk.part01.bin",
-        "bytes": 4105655,
-        "sha256": "58c16bf57473b56c0398463323dc9220fc0bf0c9fd21a509f3b45279be0a847c",
-        "url": "https://github.com/hunterlee01123/zy-release/releases/download/installer-v1.2.0-20261224.234537/GameTranslationInstaller-1.2.0-20261224.234537-release.apk.part01.bin"
+        "fileName": "GameTranslationInstaller-1.3.0-20270102.234205-release.apk.part01.bin",
+        "bytes": 16685976,
+        "sha256": "1a061cb53cb38e4aac3bb532109d1d38e658cc7832a0d501c76e032a85fcfd4b",
+        "url": "https://github.com/hunterlee01123/zy-release/releases/download/installer-v1.3.0-20270102.234205/GameTranslationInstaller-1.3.0-20270102.234205-release.apk.part01.bin"
       }
     ],
-    "publishedAt": "2026-12-24T15:46:51.293635Z"
+    "publishedAt": "2027-01-02T15:43:49.702517Z"
   }
 }
